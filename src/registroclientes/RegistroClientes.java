@@ -31,6 +31,11 @@ public class RegistroClientes {
 
         System.out.print("Ingrese edad: ");
         edad = leer.nextInt();
+        if (edad >= 18) {
+        System.out.println("Cliente mayor de edad");
+        } else {
+         System.out.println("Cliente menor de edad");
+        }
 
         System.out.println("DATOS REGISTRADOS");
         System.out.println("Nombre: " + nombre);
